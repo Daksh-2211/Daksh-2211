@@ -1,67 +1,65 @@
-<h1 align="center">Hi there 👋, I'm Bhavsar Daksh </h1> 
-<h3 align="center">🚀 DevOps Engineer | ☁️ AWS Cloud | 🐳 Docker & K8s | 🔁 CI/CD | IaC | 🔐 DevSecOps</h3>
+# Daksh Bhavsar
+
+**DevOps Engineer | Cloud Infrastructure | Kubernetes & GitOps | CI/CD Automation**
+
+Ahmedabad, India · [LinkedIn](https://www.linkedin.com/in/bhavsar-daksh-devops/) · [Portfolio](https://daksh-portfolio-coral.vercel.app/) · [GitHub repositories](https://github.com/Daksh-2211?tab=repositories)
 
 ---
 
-🌟 I’m a passionate DevOps Engineer focused on building **secure, automated, and scalable infrastructure** on the **AWS Cloud**.  
-I specialize in **CI/CD pipelines**, **containerized deployments**, **Infrastructure as Code (IaC)**, and **DevSecOps practices**.
+## About me
 
----
+I am a DevOps Engineer at CodeTrade India, working with AWS and Oracle Cloud Infrastructure (OCI) to automate application delivery, operate containerized workloads, and improve production infrastructure reliability.
 
-### 🛠️ Tech Stack
+My professional DevOps journey began in May 2025, following a year of hands-on, project-based DevOps training. I work across development, staging, and production environments, with an emphasis on repeatable deployments, infrastructure automation, observability, and secure releases.
 
-#### 👨‍💻 Languages & Frameworks
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" alt="Python"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" alt="JavaScript"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40" alt="React"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="40" alt="Node.js"/>
-</p>
+## Engineering impact
 
-#### ☁️ Cloud & IaC
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="40" alt="AWS"/>
-  <img src="https://www.vectorlogo.zone/logos/terraformio/terraformio-icon.svg" width="40" alt="Terraform"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" width="40" alt="Kubernetes"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="40" alt="Docker"/>
-</p>
+- Contributed to **40% faster release cycles** and an **80% reduction in manual deployment effort** through CI/CD automation and standardized deployment workflows.
+- Support Kubernetes workloads and GitOps-based delivery using Oracle Kubernetes Engine (OKE) and Argo CD.
+- Troubleshoot deployment failures, Linux infrastructure, networking, and production incidents.
+- Mentor two junior engineers and collaborate with development teams across multiple projects.
+- Received the **Core Stability Award** from CodeTrade India in January 2026 for production reliability and operational ownership.
 
-#### 🔄 CI/CD & Automation
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40" alt="GitHub"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gitlab/gitlab-original.svg" width="40" alt="GitLab"/>
-  <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" width="40" alt="Jenkins"/>
-</p>
+## Technical stack
 
-#### 🔐 DevSecOps & Monitoring
-<p align="left">
-<img src="https://static.cdnlogo.com/logos/s/58/sonarqube.svg" width="40" alt="SonarQube"/>
-  <img src="https://www.vectorlogo.zone/logos/prometheusio/prometheusio-icon.svg" width="40" alt="Prometheus"/>
-  <img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" width="40" alt="Grafana"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="40" alt="Linux"/>
-</p>
+| Domain | Technologies |
+| --- | --- |
+| Cloud infrastructure | AWS, Oracle Cloud Infrastructure (OCI) |
+| Infrastructure as Code | Terraform, AWS CloudFormation |
+| Containers & orchestration | Docker, Docker Compose, Kubernetes, OKE |
+| CI/CD & GitOps | GitHub Actions, Gitea Actions, Jenkins, AWS CodePipeline, CodeBuild, CodeDeploy, Argo CD, Git |
+| Linux & automation | Linux, Bash, Python |
+| Observability & reliability | Prometheus, Grafana, AWS CloudWatch, incident troubleshooting, root cause analysis |
+| DevSecOps | Trivy, Semgrep, SonarQube, OWASP ZAP |
+| Networking & data infrastructure | NGINX, SSL/TLS, DNS, VPC, load balancing, PostgreSQL, PgBouncer |
 
----
+## Engineering focus
 
-### 📫 How to reach me?
+### Cloud infrastructure & IaC
 
-- 💼 LinkedIn: [Daksh Bhavsar](https://www.linkedin.com/in/bhavsar-daksh-devops/)
-- 🐦 Twitter: [@Daksh_Bhavsar](https://twitter.com/Daksh_2211)
-- 📷 Instagram: [@daksh.devops](https://www.instagram.com/dev___2211)
-- 📧 Email: bhavsardaksh07@gmail.com
+Infrastructure provisioning, network configuration, repeatable Terraform workflows, and operational support for AWS and OCI environments.
 
----
+### Kubernetes & GitOps
 
-### 🎯 Goals
-- 🏆 Get AWS DevOps Engineer Certification  
-- 🛠 Master Kubernetes & GitOps (ArgoCD, Flux)  
-- 🔐 Strengthen DevSecOps pipeline automation  
-- 📚 Keep building real-world projects  
+Declarative application delivery, container lifecycle management, Kubernetes troubleshooting, and environment-based deployments with Argo CD.
 
----
+### CI/CD & DevSecOps
 
-🔗 *Feel free to fork, star, and collaborate!*
+Build and deployment automation, container vulnerability scanning, and reliable release workflows across development and production environments.
 
----
+### Site reliability & observability
 
-*Built with ❤️ by Bhavsar Daksh*
+Infrastructure monitoring, incident diagnosis, operational runbooks, and practical improvements to application availability and deployment reliability.
+
+## Explore my work
+
+- [Public GitHub repositories](https://github.com/Daksh-2211?tab=repositories) — code, labs, and technical work available on this account.
+- [DevOps engineering portfolio](https://daksh-portfolio-coral.vercel.app/) — professional background, skills, and project experience.
+
+Professional work described here is separate from public repository implementations; employer and client infrastructure, credentials, and proprietary source code are not shared.
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/bhavsar-daksh-devops/) · [Portfolio](https://daksh-portfolio-coral.vercel.app/)
+
+I value clear documentation, reproducible infrastructure, secure automation, and continuous improvement.
